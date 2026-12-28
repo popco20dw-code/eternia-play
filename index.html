@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>에테르니아</title>
+<meta name="description" content="열두 신전을 돌며 동료를 모으는 도트 모험 게임. 설치 없이 브라우저에서 바로 한다.">
+<meta property="og:type" content="website"><meta property="og:title" content="에테르니아"><meta property="og:description" content="열두 신전을 돌며 동료를 모으는 도트 모험 게임. 설치 없이 브라우저에서 바로 한다."><meta property="og:image" content="https://popco20dw-code.github.io/eternia-play/cover.png"><meta property="og:url" content="https://popco20dw-code.github.io/eternia-play/">
+<meta name="theme-color" content="#0e1124"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="에테르니아">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><link rel="manifest" href="app.webmanifest">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<style>
+@font-face{font-family:G;src:url(data:font/woff2;base64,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) format("woff2")}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:#0e1124;color:#f6e6c0;font:12px/1.5 G,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-user-select:none;user-select:none;overscroll-behavior:none;touch-action:none}
+canvas{display:block;outline:none;position:absolute;inset:0;image-rendering:pixelated}
+#safe{position:fixed;width:0;height:0;visibility:hidden;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+#load{position:absolute;inset:0;transition:opacity .7s;background:#0e1124}
+#load.done{opacity:0;pointer-events:none}
+#sky{width:100%;height:100%}
+#say{position:absolute;left:0;right:0;bottom:max(18px,5vh);text-align:center;font-size:12px;color:#d8c8a8;padding:0 16px;font-variant-numeric:tabular-nums}
+#say b{display:block;font-weight:400;font-size:24px;line-height:1.4;color:#ffe9b0}
+#say button{display:none;margin:10px auto 0;font:inherit;font-size:12px;min-height:44px;padding:0 24px;color:#2a1c14;background:#e0a040;border:2px solid #ffe08a;cursor:pointer}
+#load.bad button{display:block}
+#acts{position:absolute;top:max(8px,env(safe-area-inset-top));right:8px;display:flex;gap:6px;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s;--claude-color:#f6e6c0;--claude-background:#14163499;--claude-radius:3px;--claude-height:32px}
+#acts.on{opacity:1;visibility:visible}
+@media(prefers-reduced-motion:reduce){#load,#acts{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="-1">이 브라우저는 캔버스를 지원하지 않습니다.</canvas>
+<i id="safe"></i>
+<div id="acts"></div>
+<div id="load"><canvas id="sky"></canvas><p id="say"><b id="h">에테르니아를 펼치는 중</b><span id="t">잠시만 기다려 주세요</span><button id="again">다시 시도</button></p></div>
+<script>
+// ---- 배경음악: 큰 소리 파일은 게임 묶음에 넣지 않고, 필요할 때 하나씩 받아 이음새 없이 돌린다
+const LEN = {"amb_rain": 9.0, "amb_wind": 9.0, "art": 57.142857, "battle": 51.891882, "boss": 60.0, "castle": 58.77551, "chapel": 58.181814, "deep": 61.935488, "demon": 60.0, "desert": 57.6, "field": 61.935488, "forest": 68.571429, "forge": 55.384626, "holy": 65.454535, "inn": 48.0, "magic": 48.0, "neon": 52.363628, "ruin": 54.857143, "sakura": 48.0, "sea": 55.384626, "sky": 76.8, "snow": 77.837846, "starinn": 72.0, "start": 53.333333, "temple": 45.714286, "title": 77.837846, "town": 66.206893, "under": 62.608685, "waste": 50.526327}; let ctx = null; const bank = new Map();
+const load = n => {
+  let q = bank.get(n); bank.delete(n);
+  if (!q) { q = fetch('bgm/' + n + '.mp3').then(r => r.ok ? r.arrayBuffer() : Promise.reject(r.status)).then(a => new Promise((o, x) => ctx.decodeAudioData(a, o, x))); q.catch(() => bank.delete(n)); }
+  bank.set(n, q); while (bank.size > 3) bank.delete(bank.keys().next().value); return q;
+};
+class Channel {
+  constructor(p) { this.p = p; this.want = ''; this.on = ''; this.node = null; this.vol = .5; }
+  set(n) { if (n !== this.want) { this.want = n; this.sync(); } }
+  level(v) { this.vol = v; if (this.node) this.node.g.gain.setTargetAtTime(v, ctx.currentTime, .08); this.sync(); }
+  stop() { const o = this.node; this.node = null; if (o) { const t = ctx.currentTime; o.g.gain.cancelScheduledValues(t); o.g.gain.setTargetAtTime(0, t, .28); o.s.stop(t + 1.6); } }
+  async sync() {
+    if (!ctx || (!this.vol && !this.node)) return; const n = this.vol ? this.want : ''; if (n === this.on) return;
+    this.on = n; this.stop(); if (!n || !LEN[this.p + n]) return;
+    try {
+      const b = await load(this.p + n); if (this.on !== n) return; const s = ctx.createBufferSource(), g = ctx.createGain(), t = ctx.currentTime;
+      s.buffer = b; s.loop = true; s.loopStart = .12; s.loopEnd = .12 + LEN[this.p + n]; g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(this.vol, t + 1); s.connect(g).connect(ctx.destination); s.start(0, .12); this.stop(); this.node = { s, g };
+    } catch { if (this.on === n) this.on = ''; }
+  }
+}
+const bgm = new Channel(''), amb = new Channel('amb_');
+const wake = () => { if (!ctx) { const A = window.AudioContext || window.webkitAudioContext; if (!A) return; ctx = new A(); bgm.sync(); amb.sync(); } if (ctx.state !== 'running') ctx.resume().catch(() => {}); };
+for (const e of ['pointerdown', 'pointerup', 'touchend', 'keydown']) addEventListener(e, wake, { capture: true, passive: true });
+document.addEventListener('visibilitychange', () => ctx && (document.hidden ? ctx.suspend() : ctx.resume()).catch(() => {}));
+// 게임(src/Snd.gd, src/Menu.gd, src/St.gd)이 부르는 이름들
+window.eternia = {
+  bgm: n => bgm.set(n), amb: n => amb.set(n), vol: (a, b) => { bgm.level(a); amb.level(b); },
+  canfull: () => !!(document.fullscreenEnabled && document.documentElement.requestFullscreen), isfull: () => !!document.fullscreenElement,
+  full: () => { try { (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => {}); } catch { } },
+  safe: () => { const s = getComputedStyle(document.getElementById('safe')); return [s.paddingLeft, s.paddingTop, s.paddingRight, s.paddingBottom].map(v => parseFloat(v) || 0).join(); },  // 카메라 구멍이나 홈 막대가 가리는 폭 [왼쪽, 위, 오른쪽, 아래]
+  title: on => { document.getElementById('acts').className = on ? 'on' : ''; },  // 공유와 댓글 단추는 제목 화면에서만 보인다
+  solo: true,  // 나눠 주는 판(tools/build_play.py)에서 참이 된다
+  probe: !!window.eterniaProbe, info: '',
+  state: () => ctx ? ctx.state + ' ' + bgm.on + ' ' + !!bgm.node : 'none',
+};
+</script>
+<script id="saves">
+// ---- 기록 지키기: 게임이 저장할 때마다 한 벌을 여기에 맡긴다
+// 브라우저 저장소에는 그 자리에서 적고, 클로드에서 열었으면 그 사람 계정에도 곧 적는다. 그래서 다른 기기에서 이어진다.
+// 한 벌은 { t: 저장한 때, play: 논 시간, rid: 여정 이름표, past: 이 여정이 대신한 여정들의 이름표, s: 저장 글 }이다.
+{
+  const E = window.eternia, KEY = 'eternia.', ALL = [1, 2, 3], END = ['revoked', 'not_granted', 'capability_disabled', 'capability_removed', 'invalid_argument', 'transform_error'];  // 다시 해도 안 되는 것
+  const box = {}, far = {}, lost = [];  // 여기 있는 것, 계정에 있는 것, 빈칸이 없어 따로 둘 것
+  let ok = true, col = null, wait = true, up = false, docs = null, busy = false, rush = false, miss = 0, last = 0, timer = 0, seen = 0;
+  const good = q => q && q.t > 0 && typeof q.s === 'string', pick = q => ({ t: q.t, play: q.play || 0, rid: q.rid || 0, past: String(q.past || ''), s: q.s });
+  const read = s => pick({ ...JSON.parse(s), s });  // 숫자는 저장 글에서 읽는다. 엔진이 소수를 직접 넘기면 정밀도가 반으로 준다
+  try { localStorage.setItem(KEY + 'ok', '1'); for (const i of ALL) { const q = JSON.parse(localStorage.getItem(KEY + i)); if (good(q)) box[i] = pick(q); } } catch { ok = false; }
+  const hold = (i, q) => { box[i] = q; try { localStorage.setItem(KEY + i, JSON.stringify(q)); } catch { ok = false; } };
+  const sent = i => !box[i] || !!far[i] && far[i].t === box[i].t, room = i => ALL.find(j => j !== i && !box[j] && !far[j]);
+  // 같은 여정이면 더 오래 논 쪽이 앞선다. 다른 여정이면 상대를 대신하기로 한 쪽이, 그것도 아니면 나중에 저장한 쪽이 앞선다
+  const heir = (x, y) => (',' + x.past + ',').includes(',' + y.rid + ',');
+  const ahead = (x, y) => x.rid === y.rid ? (x.play - y.play || x.t - y.t) > 0 : heir(x, y) !== heir(y, x) ? heir(x, y) : x.t > y.t;
+  const away = (i, q) => { const j = room(i); if (j) hold(j, q); else lost.push(q); };
+  // 한 칸에 두 벌이 만났다. 앞선 것을 남기고, 서로 모르는 여정이면 밀려난 것도 빈칸으로 옮겨 살린다
+  const meet = (i, q) => {
+    const a = box[i]; if (!a) return hold(i, q); if (a.t === q.t && a.rid === q.rid) return;
+    const [x, y] = ahead(q, a) ? [q, a] : [a, q], safe = ALL.some(j => j !== i && [box[j], far[j]].some(z => z && z.rid === y.rid && !ahead(y, z)));
+    if (x.rid !== y.rid && !heir(x, y) && !safe) away(i, y);
+    if (x === q) hold(i, q);
+  };
+  const apply = () => { for (const [i, q] of docs) far[i] = q; for (const [i, q] of docs) meet(i, q); docs = null; E.rev++; };
+  const send = async () => {
+    clearTimeout(timer); timer = 0; if (!col || !up || busy) return; busy = true; rush = false; last = Date.now(); let again = false;
+    try {
+      while (lost.length) { await col.doc('kept' + lost[0].rid).set(lost[0]); lost.shift(); }
+      for (const i of ALL) {
+        const q = box[i], d = col.doc('slot' + i); if (sent(i)) continue;
+        const z = await d.get(); if (z.metadata && z.metadata.fromCache) { again = true; continue; }  // 계정에 무엇이 있는지 모르면 덮지 않는다
+        const c = z.exists && z.data();
+        if (good(c) && !(far[i] && far[i].t === c.t)) { far[i] = pick(c); if (c.t !== q.t) { meet(i, far[i]); E.rev++; } if (sent(i)) continue; }  // 그사이 다른 기기가 적었다
+        if (box[i] !== q) { again = true; continue; }
+        await d.set(q); far[i] = q;
+      }
+      miss = 0;
+    } catch (e) { if (END.includes(e && e.code)) col = null; else { again = true; miss++; } }
+    busy = false; if (again || lost.length || !ALL.every(sent)) { if (rush) send(); else soon(); }
+  };
+  const soon = () => { if (col && !timer) timer = setTimeout(send, Math.max(0, last + 20000 * Math.min(16, 2 ** Math.max(0, miss - 2)) - Date.now())); };  // 거푸 안 되면 점점 뜸하게
+  const link = async () => {
+    const C = window.claude; if (!C || !C.use) return true; const [db, user] = await Promise.all([C.use('db'), C.use('user')]), id = db && user && await user.id(); if (!id) return true;
+    const c = db.collection('data/users/' + id), hear = () => c.onSnapshot(z => {
+      docs = z.docs.filter(d => !(d.metadata && d.metadata.hasPendingWrites)).map(d => [+(/^slot([123])$/.exec(d.id) || [])[1], d.data()]).filter(q => q[0] && good(q[1])).map(q => [q[0], pick(q[1])]).filter(q => !(far[q[0]] && far[q[0]].t === q[1].t)); if (up && docs.length) apply();
+      if (!z.metadata.fromCache) { col = c; wait = false; soon(); }
+    }, e => { wait = false; if (END.includes(e && e.code)) col = null; else setTimeout(hear, 30000); });  // 잠깐 끊긴 것이면 다시 듣는다
+    hear();
+  };
+  link().then(q => { if (q) wait = false; }, () => { wait = false; }); setTimeout(() => { wait = false; }, 10000);
+  const bye = () => { try { if (E.bye) E.bye(); } catch { } rush = busy; send(); };  // 창을 닫거나 다른 앱으로 넘어가는 순간
+  document.addEventListener('visibilitychange', () => { if (document.hidden) bye(); }); addEventListener('pagehide', bye);
+  Object.assign(E, {
+    rev: 0, bye: null,
+    keep: (i, s) => { (E.rev === seen ? hold : meet)(i, read(s)); soon(); },  // 방금 온 기록을 게임이 아직 못 봤으면 견주어 본다
+    rest: (i, s) => meet(i, read(s)),  // 게임이 켜질 때 가지고 있던 파일
+    part: i => { const q = box[i]; delete box[i]; if (q) away(i, q); E.rev++; },  // 이 칸을 지금 여정이 쓰기로 했다. 여기 온 기록은 빈칸으로 옮긴다
+    start: () => { up = true; if (docs) apply(); E.rev++; soon(); },
+    news: had => { const t = JSON.parse(had); seen = E.rev; return JSON.stringify(ALL.filter(i => box[i] && box[i].t !== t[i - 1]).map(i => [i, box[i].s])); },  // had: 게임이 가진 세 벌의 저장한 때
+    where: () => col && miss < 3 ? 'account' : wait ? 'wait' : ok ? 'here' : 'none',
+  });
+}
+</script>
+<script>
+
+// ---- 불러오기 화면: 열두 신의 별이 받은 만큼 켜지고, 주인공이 언덕을 오른다
+const $ = i => document.getElementById(i), sky = $('sky'), g = sky.getContext('2d'), GOD = ["#ffe08a", "#8fe07a", "#ff8a4a", "#a8ecff", "#6ad8d0", "#c8f0c0", "#ffe24a", "#d8a05a", "#c890ff", "#f0d090", "#b8c0ff", "#9af0d8"]; let now = 0, shown = 0, over = false, W = 0, H = 0; const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const hero = new Image(); hero.src = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAAgCAMAAADKd1bWAAAAYFBMVEUAAAAwIDOZWD7/1ZZliLx6OyzWRU/ieHa0KDxIaKQ8R3u2hmlTPkUxHTfpkGn/z3E3KECEc25TRVP/6b2Rp8MAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADr0Dj0AAAAIHRSTlMA//////////////////////////8AAAAAAAAAAAAAAGTP5fYAAAI/SURBVHja7ZmNbsIwDITjlnZ0dG2Bvf+zLn8tDGJfGivTpmEhKvG5dzknbGMY86odRaTjv94fCNCpIdvCdiGuDVDfXxSwqGlci32UcG2A6v5AwL68VQnXBqjvjwya5uSKa4BcGaC2PxKgrmskBcS1Aer7Kw3+Os8R8B1t19lHEdcGqOqfZ9C1tq5Xe6UirgtQ1T9PoN2qjGsDVPTPEZjsy54Vcm2Aqv47DdD9Wv2f98cCNNFd7efKAAboG6U/ECDq7aN/W2sv1wcwQJ/U/pIAHXtbx8jneS/PWiAIKOq7m1X+sgD1IWCseT5+HyHiWQvMCHinn9wAlkN/WcCvzT3dTtBAO3hKn0oCckd43QD2iKMBAQH3/nYfImk4+Po8HB4GIPOEfnpAYsCb/rO82wCewwFhAf80DGxAmT/qpweEAg6b/jP34gKHA/I7yArErsGPbp6Jkg08f9RnBgQDrvrJDRI4GtC2g6xB/DWyBWjbifZwyhuQHHDa9Bl7noMBPQVIGjiFdYDpFSCOBoQCbvqFHOS7C8AM4P2uSnj2AKv4owFhA/tjflncIVouFwlzDdoBGi+9OHHi/ucXvNMc6hsKEbyE4RLay/l8HonFoIEfIPS3HeM4cnfHBgGjAQZ94pa/Yn9J5gvYoAZkwOIQQcCuQcbWQGoIB5hZ/ooNfdgiFhvUgAxYHJQF7BpkLMvHlTPLvwXj3mPbjXIDMmBxUJawMTL2VGyIf9IKJ1D8Xgt9sxVPiGygc5Ex+1n4Vf+3vgCmjDoBD6W2ggAAAABJRU5ErkJggg==';
+const size = () => { const k = Math.max(2, Math.floor(Math.min(innerWidth / 170, innerHeight / 125))); W = Math.ceil(innerWidth / k); H = Math.ceil(innerHeight / k); sky.width = W; sky.height = H; g.imageSmoothingEnabled = false; };
+const box = (x, y, w, h, c) => { g.fillStyle = c; g.fillRect(Math.round(x), Math.round(y), w, h); };
+const hill = x => H * .70 - Math.sin(x / W * 2.6 + .35) * H * .13 - Math.sin(x / W * 9) * 2;
+const draw = ms => {
+  if (over) return; requestAnimationFrame(draw); shown += (now - shown) * .08; const s = calm ? 0 : ms / 1000;
+  ['#141634', '#1b1d44', '#272655', '#383061', '#51396a', '#74486d'].forEach((c, i) => box(0, H * (i ? .12 + i * .11 : 0), W, H, c));
+  for (let i = 0; i < 70; i++) { const x = (i * 97.3) % W, y = (i * 53.7) % (H * .5); if ((i * 7 + Math.floor(s * 1.5)) % 11) box(x, y, 1, 1, i % 3 ? '#5a5a90' : '#9a94c8'); }
+  GOD.forEach((c, i) => {  // 열두 별은 활처럼 걸린다
+    const a = (i + .5) / 12, x = W * (.1 + a * .8), y = H * (.36 - Math.sin(a * Math.PI) * .2), on = shown * 12 > i + .15, p = on && (calm || Math.sin(s * 2 + i * 1.7) > -.6);
+    if (on) { box(x - 2, y, 5, 1, c); box(x, y - 2, 1, 5, c); box(x - 1, y - 1, 3, 3, c); box(x, y, 1, 1, '#fff'); if (p) { box(x - 4, y, 9, 1, c); box(x, y - 4, 1, 9, c); } } else { box(x - 1, y, 3, 1, '#4a4678'); box(x, y - 1, 1, 3, '#4a4678'); }
+  });
+  for (let x = 0; x < W; x += 2) { const y = hill(x + W * .35) - H * .05; box(x, y, 2, H, '#2c2450'); }
+  const mx = W * .8, my = hill(mx) - 2;  // 언덕 위의 풍차
+  box(mx - 5, my - 26, 11, 28, '#1a1636'); box(mx - 7, my - 6, 15, 9, '#1a1636'); box(mx - 6, my - 29, 13, 4, '#1a1636'); box(mx - 1, my - 12, 3, 4, '#ffce6a');
+  for (let k = 0; k < 4; k++) { const a = s * .7 + k * Math.PI / 2; for (let r = 3; r < 21; r++) { box(mx + Math.cos(a) * r, my - 24 + Math.sin(a) * r, 1, 1, '#0f0d24'); if (r > 7) box(mx + Math.cos(a) * r - Math.sin(a) * 2, my - 24 + Math.sin(a) * r + Math.cos(a) * 2, 2, 2, '#120f2a'); } }
+  for (let x = 0; x < W; x += 1) { const y = hill(x); box(x, y, 1, H, '#15122c'); box(x, y, 1, 1, '#4a3f72'); }
+  const hx = W * (.1 + shown * .6), f = Math.floor(s * 9) % 8; if (hero.complete && hero.width) g.drawImage(hero, f * 32, 0, 32, 32, Math.round(hx - 16), Math.round(hill(hx) - 28), 32, 32);
+  box(hx + 7, hill(hx) - 11, 2, 2, '#ffe08a');
+};
+size(); addEventListener('resize', size); requestAnimationFrame(draw);
+const SAY = [[0, '열두 별을 켜는 중'], [.3, '지도를 펼치는 중'], [.6, '이정석을 깨우는 중'], [.85, '동료들을 부르는 중']], BYTES = {"wasm": 32012415, "data": 6781053}, ALL = BYTES.wasm + BYTES.data, got = { wasm: 0, data: 0 };
+const step = () => { const n = Math.min(got.wasm, BYTES.wasm) + Math.min(got.data, BYTES.data); now = n / ALL; if (over) return; $('h').textContent = SAY.filter(q => now >= q[0]).pop()[1]; $('t').textContent = now >= 1 ? '곧 시작합니다' : (n / 1048576).toFixed(1) + ' / ' + (ALL / 1048576).toFixed(1) + ' MB'; };
+const fail = e => { console.error(e); $('load').className = 'bad'; $('h').textContent = '게임을 불러오지 못했습니다'; $('t').textContent = String(e && e.message || e); };
+$('again').onclick = () => location.reload();
+</script>
+<script src="index.js?v=c430d0e8fb"></script>
+<script>
+(async () => {
+  try {
+    const miss = Engine.getMissingFeatures({ threads: false }); if (miss.length) throw new Error('이 브라우저에서는 실행할 수 없습니다. 최신 크롬, 엣지, 사파리, 파이어폭스를 써 주세요. (' + miss.join(', ') + ')');
+    // 게임 자료는 표준 wasm 파일의 사용자 구역에 담겨 있다
+    const pack = (async () => {
+      const r = await fetch('data.wasm?v=0211ccdb95'); if (!r.ok) throw new Error('게임 자료를 받지 못했습니다 (' + r.status + ')');
+      const rd = r.body.getReader(), out = new Uint8Array(BYTES.data); let n = 0; for (;;) { const { done, value } = await rd.read(); if (done) break; out.set(value, n); n += value.length; got.data = n; step(); }
+      return new Uint8Array(WebAssembly.Module.customSections(await WebAssembly.compile(out), 'eternia')[0]);
+    })();
+    const eng = new Engine({ canvas: $('canvas'), executable: 'index', args: ['--main-pack', 'index.pck'], canvasResizePolicy: 2, focusCanvas: true, experimentalVK: true, fileSizes: { 'index.wasm': BYTES.wasm }, onProgress: n => { got.wasm = n; step(); }, onExit: () => {} });
+    const main = Engine.load('index', BYTES.wasm); main.catch(fail);
+    const [buf] = await Promise.all([pack, eng.init('index')]); got.wasm = BYTES.wasm; step(); await eng.preloadFile(buf, 'index.pck'); await eng.start();
+    window.eternia.ready = true; $('load').className = 'done'; setTimeout(() => { over = true; $('load').remove(); }, 800); $('canvas').focus();
+  } catch (e) { fail(e); }
+})();
+</script>
+</body>
+</html>
