@@ -158,7 +158,7 @@ const draw = ms => {
   box(hx + 7, hill(hx) - 11, 2, 2, '#ffe08a');
 };
 size(); addEventListener('resize', size); requestAnimationFrame(draw);
-const SAY = [[0, '열두 별을 켜는 중'], [.3, '지도를 펼치는 중'], [.6, '이정석을 깨우는 중'], [.85, '동료들을 부르는 중']], BYTES = {"wasm": 32012415, "data": 6781885}, ALL = BYTES.wasm + BYTES.data, got = { wasm: 0, data: 0 };
+const SAY = [[0, '열두 별을 켜는 중'], [.3, '지도를 펼치는 중'], [.6, '이정석을 깨우는 중'], [.85, '동료들을 부르는 중']], BYTES = {"wasm": 32012415, "data": 6782413}, ALL = BYTES.wasm + BYTES.data, got = { wasm: 0, data: 0 };
 const step = () => { const n = Math.min(got.wasm, BYTES.wasm) + Math.min(got.data, BYTES.data); now = n / ALL; if (over) return; $('h').textContent = SAY.filter(q => now >= q[0]).pop()[1]; $('t').textContent = now >= 1 ? '곧 시작합니다' : (n / 1048576).toFixed(1) + ' / ' + (ALL / 1048576).toFixed(1) + ' MB'; };
 const fail = e => { console.error(e); $('load').className = 'bad'; $('h').textContent = '게임을 불러오지 못했습니다'; $('t').textContent = String(e && e.message || e); };
 $('again').onclick = () => location.reload();
@@ -170,7 +170,7 @@ $('again').onclick = () => location.reload();
     const miss = Engine.getMissingFeatures({ threads: false }); if (miss.length) throw new Error('이 브라우저에서는 실행할 수 없습니다. 최신 크롬, 엣지, 사파리, 파이어폭스를 써 주세요. (' + miss.join(', ') + ')');
     // 게임 자료는 표준 wasm 파일의 사용자 구역에 담겨 있다
     const pack = (async () => {
-      const r = await fetch('data.wasm?v=ed794132f5'); if (!r.ok) throw new Error('게임 자료를 받지 못했습니다 (' + r.status + ')');
+      const r = await fetch('data.wasm?v=9b97e3712d'); if (!r.ok) throw new Error('게임 자료를 받지 못했습니다 (' + r.status + ')');
       const rd = r.body.getReader(), out = new Uint8Array(BYTES.data); let n = 0; for (;;) { const { done, value } = await rd.read(); if (done) break; out.set(value, n); n += value.length; got.data = n; step(); }
       return new Uint8Array(WebAssembly.Module.customSections(await WebAssembly.compile(out), 'eternia')[0]);
     })();
